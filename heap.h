@@ -20,6 +20,8 @@ class Heap{
 
  private:
     std::vector<int> vdata; //store the binary heap tree as a dynamic array
+    void bubbledown(int i = 0);
+    void bubbleup(int i = -1);
 };
 
 #endif
